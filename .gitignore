@@ -1,0 +1,4 @@
+Entorno Virtual de Python
+venv/ *.pyc
+Ignorar caché y directorios de macOS/Python
+.DS_Store pycache/
